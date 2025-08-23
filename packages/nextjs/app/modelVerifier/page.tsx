@@ -5,6 +5,7 @@ import { buildPoseidon } from "circomlibjs";
 import { ethers } from "ethers";
 import { groth16 } from "snarkjs";
 
+
 export default function ModelVerifier() {
   const [w, setW] = useState("");
   const [b, setB] = useState("");
@@ -19,7 +20,7 @@ export default function ModelVerifier() {
   const [proof, setProof] = useState<any>(null);
 
   // Replace with your deployed contract address
-  const CONTRACT_ADDRESS = "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527"; // Update with your contract address
+  const CONTRACT_ADDRESS = "0x676BF7CCf46006A531f16CA0277F32e2e32F1448"; // Update with your contract address
   const CONTRACT_ABI = [
     {
       inputs: [
